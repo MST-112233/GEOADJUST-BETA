@@ -1,11 +1,81 @@
 {
   "rooms": {
+    "GnG_01": {
+      "enabled": true,
+      "generation": "fc0e1bb1061818e7f5f8a6d48632e839",
+      "iterations": 600000,
+      "password_hash": "8d42b39f7040df21e6860055a88fdaab3b8a6b1e32101c9a74aae56ccf2374e3",
+      "salt": "7deb08f27de00580100db135e9f21f5b"
+    },
+    "GnG_02": {
+      "enabled": true,
+      "generation": "4a9b72ed8c3639d8e03962b1d837f612",
+      "iterations": 600000,
+      "password_hash": "9348bdb780cc24c4974fa2246d62d5c2ee1f361c866747899e089d12f2dd3705",
+      "salt": "e5efeaaf4706d29230a074f4ed17ab16"
+    },
+    "PUO1": {
+      "enabled": true,
+      "generation": "a9fe2ae214eacb51cefcce36140ee981",
+      "iterations": 600000,
+      "password_hash": "77c5c0c426bd44acd315481ffe96fceadb03f2752ee80232ff0dc4caceaa9b3b",
+      "salt": "4514347ed93963410f3afe224926f7e8"
+    },
+    "PUO2": {
+      "enabled": true,
+      "generation": "6187f7b0533d2b1661f3d114767e501e",
+      "iterations": 600000,
+      "password_hash": "1a5bf90bfedbeb65ca8859746d43ca29837fd8177239a3d8e68b349f48b05d99",
+      "salt": "9bf9693683eb6f19ed5d22110f8d3606"
+    },
+    "PUO3": {
+      "enabled": true,
+      "generation": "fd644bc35a37789d57389c62bced881b",
+      "iterations": 600000,
+      "password_hash": "9d122f35b3ce1f6459faf521de67783971a44d25668fc1381e5dbfdef88b0bcf",
+      "salt": "08c56f9b6b514213acf1d6bf7c015d3f"
+    },
     "Room_TAN": {
       "enabled": true,
       "generation": "50ae785b2a3caa762a64c07dffc4bed1",
       "iterations": 600000,
       "password_hash": "332b15ad892e290d7b280e696310c684dc6f8bf0d104ba6007321092fdf79e52",
       "salt": "655d049264785f522a3e987ef2b45761"
+    },
+    "TEST_01": {
+      "enabled": true,
+      "generation": "7434f7bfc642492679470793d071f0db",
+      "iterations": 600000,
+      "password_hash": "50a24c8d3ccb5d4d6f7e136baf0d6279e6a752a30e578b1f38e1c70fa6c937fe",
+      "salt": "b690b95a459930817f0a006f907c6da8"
+    },
+    "TEST_02": {
+      "enabled": true,
+      "generation": "59748147c08e4abdf0149be0f7dccb99",
+      "iterations": 600000,
+      "password_hash": "e96e751cbcfb0945f3adf19e078f3441b97c68877649e11aab69d8268cb8203b",
+      "salt": "ab076b4294a8200de06e0a12431ff776"
+    },
+    "UITM1": {
+      "enabled": true,
+      "generation": "52529af021f17bdf7785405de464632c",
+      "iterations": 600000,
+      "password_hash": "049798207759b5ccfa3822673320a898a5ee31b36d901e2ad884af19a40876d3",
+      "salt": "61d3ab0e8b1d283cbd0fec3aa3e3a748"
+    },
+    "UITM2": {
+      "enabled": true,
+      "generation": "25eff62d8362e81e7755d411ec199e8b",
+      "iterations": 600000,
+      "password_hash": "4996e0f1ee412618c1c9a7627d5441d1ffc0bee7b939622cf562f9177e643634",
+      "salt": "a0b23b741ae9327e9ea6342139e3c8f3"
+    },
+    "UITM3": {
+      "enabled": true,
+      "generation": "cc464a168808d4a682fc6c47307a6475",
+      "iterations": 600000,
+      "password_hash": "d77d69324ece1d43ca27029b445461375537e05efedd5db549030f8be44956e3",
+      "salt": "d3c6b84f5f62402d26bfd14df7a90d4f"
     }
   }
 }
