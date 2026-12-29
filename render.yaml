@@ -1,0 +1,18 @@
+# render.yaml
+services:
+  - type: web
+    name: geoadjust-tracking
+    runtime: python
+    plan: free
+    region: singapore
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn -k geventwebsocket.gunicorn.workers.GeventWebSocketWorker -w 1 --bind 0.0.0.0:$PORT updated_app:app
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.0
+      - key: SECRET_KEY
+        generateValue: true
+      - key: PORT
+        value: 5000
+    healthCheckPath: /health
+    autoDeploy: true
